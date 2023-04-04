@@ -1,5 +1,5 @@
 ### Repository maintenance
 * `$ n.run webpack`
-* Edit `index.html` using the commit hash
+* Edit `index.html` (commit hash)
 * `$ n.version.patch`
-* Edit `README.md` using the version number
+* Edit `README.md` (version number)
