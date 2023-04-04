@@ -1,5 +1,5 @@
-### Repository maintenance
+### Memo for repository maintenance
 * `$ n.run webpack`
-* Edit `index.html` (commit hash)
+* `index.html` (commit hash)
 * `$ n.version.patch`
-* Edit `README.md` (version number)
+* `README.md` (version number)
