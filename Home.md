@@ -17,3 +17,7 @@ The following part is not captured in the current parser.　In practice, there s
 ```
 
 # Repository maintenance
+* `$ n.run webpack`
+* `$ n.version.patch`
+* Edit `index.html` using the commit hash
+* Edit `README.md` using the version number
