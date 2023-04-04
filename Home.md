@@ -1,9 +1,9 @@
 ### Repository maintenance
 * `$ n.run webpack`
-* `up`
+  * `up`
 * Edit `index.html` using the commit hash
-* `up`
+  * `up`
 * `$ n.version.patch`
-* `push`
+  * `push`
 * Edit `README.md` using the version number
-* `up`
+  * `up`
