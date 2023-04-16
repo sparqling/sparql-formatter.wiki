@@ -3,5 +3,5 @@
 * Edit files
   * `index.html` (version number)
   * `README.md` (version number)
-* `$ up Update version`
+* `$ g.commit Update version`
 * `$ n.version.patch` & `$ push`
