@@ -1,16 +1,19 @@
 ### URLs
 Web site
 * https://sparqling.github.io/sparql-formatter/
-* https://purl.org/sparql-formatter
 * https://spang.dbcls.jp/sparql-formatter
+* https://purl.org/sparql-formatter
+* https://purl.org/spf
 
 Ontology
-* https://purl.org/sparql-formatter/ontology
 * https://spang.dbcls.jp/sparql-formatter/etc/ontology.ttl
+* https://purl.org/sparql-formatter/ontology
+* https://purl.org/spf/ontology
 
 JSON-LD
-* https://purl.org/sparql-formatter/context.jsonld
 * https://spang.dbcls.jp/sparql-formatter/etc/context.jsonld
+* https://purl.org/sparql-formatter/context.jsonld
+* https://purl.org/spf/context.jsonld
 
 ### For maintenance
 * `$ n.run webpack` & `$ up`
