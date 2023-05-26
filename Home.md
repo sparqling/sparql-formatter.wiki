@@ -8,7 +8,7 @@ Web site
 Ontology
 * https://spang.dbcls.jp/sparql-formatter/etc/ontology.ttl
 * https://purl.org/sparql-formatter/ontology
-* https://purl.org/spf/etc/ontology
+* https://purl.org/spf/etc/ontology.ttl
 
 JSON-LD
 * https://spang.dbcls.jp/sparql-formatter/etc/context.jsonld
