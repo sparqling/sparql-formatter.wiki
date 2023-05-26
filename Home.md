@@ -1,4 +1,14 @@
+### URLs
 * https://purl.org/sparql-formatter
+* https://spang.dbcls.jp/sparql-formatter
+
+Ontology
+* https://purl.org/sparql-formatter/ontology
+* https://spang.dbcls.jp/sparql-formatter/etc/ontology.ttl
+
+JSON-LD
+* https://purl.org/sparql-formatter/context.jsonld
+* https://spang.dbcls.jp/sparql-formatter/etc/context.jsonld
 
 ### Memo for repository maintenance
 * `$ n.run webpack` & `$ up`
