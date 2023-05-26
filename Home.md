@@ -12,7 +12,7 @@ JSON-LD
 * https://purl.org/sparql-formatter/context.jsonld
 * https://spang.dbcls.jp/sparql-formatter/etc/context.jsonld
 
-### Repository maintenance
+### For maintenance
 * `$ n.run webpack` & `$ up`
 * Edit files
   * `index.html` (version number)
