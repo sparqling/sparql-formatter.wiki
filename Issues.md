@@ -1,10 +1,10 @@
-### Typo found in 17.4.1.8 query
+Fixed typo found in 17.4.1.8 query
 ```
-SELECT ?aLabel1 ?bLabel
-```
-should be
-```
-SELECT ?aLabel ?bLabel
+$ diff 17.4.1.8a.rq~ 17.4.1.8a.rq
+4c4
+< SELECT ?aLabel1 ?bLabel
+---
+> SELECT ?aLabel ?bLabel
 ```
 
 ### Rule 116
