@@ -18,5 +18,5 @@ JSON-LD
 * Edit files
   * `index.html` (version number)
   * `README.md` (version number)
-* `$ g.commit Update version`
+* `$ add .` & `$ g.commit Update version`
 * `$ n.version.patch` & `$ push`
