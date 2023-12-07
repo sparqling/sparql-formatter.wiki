@@ -1,3 +1,43 @@
+```json
+{
+  "type": "Query",
+  "queryBody": {
+    "select": [
+      "*"
+    ],
+    "where": [
+      {
+        "type": "TriplesBlock",
+        "triplePattern": [
+          {
+            "subject": {
+              "variable": "s"
+            },
+            "properties": [
+              {
+                "predicate": {
+                  "variable": "p"
+                },
+                "objects": [
+                  {
+                    "variable": "o"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "limitOffset": [
+      {
+        "limit": 10
+      }
+    ]
+  }
+}
+```
+
 ```sparql
 SELECT * WHERE { ?s ?p ?o } LIMIT 10
 ```
