@@ -1,3 +1,16 @@
+```Turtle
+@prefix : <https://purl.org/sparql-formatter/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a :Query ;
+    :queryBody [ :limitOffset [ :limit 10 ] ;
+            :select "*" ;
+            :where [ a :TriplesBlock ;
+                    :triplePattern [ :properties [ :objects [ :variable "o" ] ;
+                                    :predicate [ :variable "p" ] ] ;
+                            :subject [ :variable "s" ] ] ] ] .
+```
+
 ```json
 {
   "type": "Query",
