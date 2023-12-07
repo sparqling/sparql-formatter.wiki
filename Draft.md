@@ -1,3 +1,12 @@
+
+```sparql
+SELECT *
+WHERE {
+  ?s ?p ?o .
+}
+LIMIT 10
+```
+
 ```javascript
 SPARQL = QueryUnit / UpdateUnit
 // [1]
@@ -19,13 +28,4 @@ Query = p:Prologue WS* q:( SelectQuery / ConstructQuery / DescribeQuery / AskQue
 UpdateUnit = Update
 // [4]
 Prologue = ( BaseDecl / PrefixDecl )*
-```
-
-
-```
-SELECT *
-WHERE {
-  ?s ?p ?o .
-}
-LIMIT 10
 ```
