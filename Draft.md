@@ -17,4 +17,6 @@ Query = p:Prologue WS* q:( SelectQuery / ConstructQuery / DescribeQuery / AskQue
 }
 // [3]
 UpdateUnit = Update
+// [4]
+Prologue = ( BaseDecl / PrefixDecl )*
 ```
