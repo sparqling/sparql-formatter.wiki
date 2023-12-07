@@ -1,3 +1,6 @@
+```sparql
+SELECT * WHERE { ?s ?p ?o } LIMIT 10
+```
 
 ```sparql
 SELECT *
