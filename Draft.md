@@ -4,9 +4,6 @@
 
 [] a :Query ;
    :queryBody [
-       :limitOffset [
-           :limit 10
-       ] ;
        :select "*" ;
        :where [
            a :TriplesBlock ;
@@ -23,6 +20,9 @@
                    ]
                ]
            ]
+       ] ;
+       :limitOffset [
+           :limit 10
        ]
    ] .
 ```
