@@ -20,3 +20,12 @@ UpdateUnit = Update
 // [4]
 Prologue = ( BaseDecl / PrefixDecl )*
 ```
+
+
+```
+SELECT *
+WHERE {
+  ?s ?p ?o .
+}
+LIMIT 10
+```
