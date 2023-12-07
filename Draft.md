@@ -1,0 +1,18 @@
+```javascript
+SPARQL = QueryUnit / UpdateUnit
+// [1]
+QueryUnit = Query
+// [2]
+Query = p:Prologue WS* q:( SelectQuery / ConstructQuery / DescribeQuery / AskQuery ) v:ValuesClause
+{
+  let ast = { type: 'Query' };
+  if (p.length) {
+    ast.prologue = p;
+  }
+  ast.queryBody = q;
+  if (v) {
+    ast.values = v;
+  }
+  return ast;
+}
+```
