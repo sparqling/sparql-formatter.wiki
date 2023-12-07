@@ -3,12 +3,28 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 [] a :Query ;
-   :queryBody [ :limitOffset [ :limit 10 ] ;
-                :select "*" ;
-                :where [ a :TriplesBlock ;
-                         :triplePattern [ :subject [ :variable "s" ] ;
-                                          :properties [ :predicate [ :variable "p" ] ;
-                                                        :objects [ :variable "o" ] ] ] ] ] .
+   :queryBody [
+       :limitOffset [
+           :limit 10
+       ] ;
+       :select "*" ;
+       :where [
+           a :TriplesBlock ;
+           :triplePattern [
+               :subject [
+                   :variable "s"
+               ] ;
+               :properties [
+                   :predicate [
+                       :variable "p"
+                   ] ;
+                   :objects [
+                       :variable "o"
+                   ]
+               ]
+           ]
+       ]
+   ] .
 ```
 
 ```json
