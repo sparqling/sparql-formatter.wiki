@@ -1,3 +1,4 @@
+An excerpt from the EBNF of SPARQL and the corresponding PEG rules
 ```javascript
 SPARQL = QueryUnit / UpdateUnit
 // [1]
@@ -20,11 +21,11 @@ UpdateUnit = Update
 // [4]
 Prologue = ( BaseDecl / PrefixDecl )*
 ```
-
+Input SPARQL
 ```sparql
 SELECT * WHERE { ?s ?p ?o } LIMIT 10
 ```
-
+Formatted SPARQL
 ```sparql
 SELECT *
 WHERE {
@@ -32,7 +33,7 @@ WHERE {
 }
 LIMIT 10
 ```
-
+JSON-LD context
 ```json
 {
   "@context": {
@@ -44,7 +45,7 @@ LIMIT 10
   }
 }
 ```
-
+JSON
 ```json
 {
   "type": "Query",
@@ -84,7 +85,7 @@ LIMIT 10
   }
 }
 ```
-
+Turtle
 ```Turtle
 @prefix : <https://purl.org/sparql-formatter/ontology#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
