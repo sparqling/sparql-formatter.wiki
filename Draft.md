@@ -35,6 +35,18 @@ LIMIT 10
 
 ```json
 {
+  "@context": {
+    "@vocab": "https://purl.org/sparql-formatter/ontology#",
+    "type": "@type",
+    "dataType": {
+      "@type": "@id"
+    }
+  }
+}
+```
+
+```json
+{
   "type": "Query",
   "queryBody": {
     "select": [
@@ -69,18 +81,6 @@ LIMIT 10
         "limit": 10
       }
     ]
-  }
-}
-```
-
-```json
-{
-  "@context": {
-    "@vocab": "https://purl.org/sparql-formatter/ontology#",
-    "type": "@type",
-    "dataType": {
-      "@type": "@id"
-    }
   }
 }
 ```
