@@ -13,7 +13,7 @@ JSON-LD
 * https://spang.dbcls.jp/sparql-formatter/etc/context.jsonld
 * https://purl.org/sparql-formatter/context.jsonld
 
-### For maintenance
+### Note for maintenance
 * `$ n.run webpack` & `$ up`
 * Edit files
   * `index.html` (version number) => not necessary
@@ -21,7 +21,7 @@ JSON-LD
 * `$ add .` & `$ g.commit Update version`
 * `$ n.version.patch` & `$ push`
 
-### Test Examples
+### Note: Examples for test
 Fixed typo found in 17.4.1.8 query
 ```
 $ diff 17.4.1.8a.rq~ 17.4.1.8a.rq
