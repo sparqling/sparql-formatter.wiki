@@ -31,7 +31,7 @@ $ diff 17.4.1.8a.rq~ 17.4.1.8a.rq
 > SELECT ?aLabel ?bLabel
 ```
 
-### Modify Rule 116
+### Note: Rule 116
 ```
 [116] AdditiveExpression ::= MultiplicativeExpression ( '+' MultiplicativeExpression | '-' MultiplicativeExpression | ( NumericLiteralPositive | NumericLiteralNegative ) ( ( '*' UnaryExpression ) | ( '/' UnaryExpression ) )* )*
 ```
