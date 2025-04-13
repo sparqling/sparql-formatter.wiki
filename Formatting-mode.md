@@ -1,3 +1,9 @@
+## areEual関数を作成
+以下のいずれかの場合は`true`
+* `Var`で、`varType`が同じで、`varname`も同じ
+* `iriref`が同じ
+* `PrefixedName`で、`pn_prefix`と`pn_local`が同じ
+
 ## Compact mode
 Rule [83] を修正
 * `;`の前後の`p o`を比較
