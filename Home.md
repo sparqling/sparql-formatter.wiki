@@ -13,14 +13,6 @@ JSON-LD
 * https://spang.dbcls.jp/sparql-formatter/etc/context.jsonld
 * https://purl.org/sparql-formatter/context.jsonld
 
-### Note for maintenance
-* `$ n.run webpack` & `$ up`
-* Edit files
-  * `index.html` (version number) => not necessary
-  * `README.md` (version number)
-* `$ add .` & `$ g.commit Update version`
-* `$ n.version.patch` & `$ push`
-
 ### Note: Examples for test
 Fixed typo found in 17.4.1.8 query
 ```
