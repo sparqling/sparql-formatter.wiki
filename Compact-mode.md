@@ -1,1 +1,1 @@
-# Compact mode
+[83]を修正
